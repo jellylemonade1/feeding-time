@@ -14,3 +14,17 @@ The program runs through the loop again and again until the conditions are met f
             run = False
 ```
 When the quit button is pressed on the window, an event is generated which has a type of `pygame.QUIT`. If this happens, the variable `run` is changed to `False` and the while loop stops.
+
+# 2
+Added the background. 
+
+Added the background image to the image folder.
+
+Loaded the image into main.py:
+`background = pygame.image.load('./images/background.png')`
+
+Scaled the image to the right size:
+`background_scaled = pygame.transform.scale(background, (SCREEN_WIDTH, SCREEN_HEIGHT))`
+
+Image is blitted onto the screen:
+`screen.blit(background_scaled,(0, 0))`
